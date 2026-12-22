@@ -79,7 +79,7 @@
 		</PackageReference>
 		<PackageReference Include="Spectre.Console.Cli" Version="0.57.2" />
 		<PackageReference Include="Spectre.Console.Extensions.Progress" Version="1.0.2" />
-		<PackageReference Include="YamlDotNet" Version="18.1.0" />
+		<PackageReference Include="YamlDotNet" Version="18.1.2" />
 	</ItemGroup>
 
 	<ItemGroup>
